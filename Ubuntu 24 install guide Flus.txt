@@ -1,0 +1,28 @@
+Ubuntu 24
+
+apt update && sudo apt upgrade -y
+
+apt install unzip wget
+
+apt update
+
+sudo apt --fix-broken install
+
+sudo apt install -y erlang
+
+Upload the file and unzip then
+
+sudo dpkg -i flussonic_24.03_all.deb
+
+chmod +x ./install
+
+./install
+
+
+----------------------
+license: l4|AbOFvyPq7piW0ub_MfFUL2|r6BzpmVPpjgKpn9IunpFp6lLbCZOp3
+
+This license work for Official release too You can have a Try
+
+Above file Its fully nulled no need the License
+Thank bro

@@ -1,0 +1,25 @@
+#!/bin/bash
+
+GREEN='\033[0;32m'
+RED='\033[0;31m'
+NC='\033[0m'
+
+apt-get update
+sudo dpkg -i *.deb
+cp flussonic.conf /etc/flussonic
+hosts="/etc/hosts"
+localhost="127.0.0.1"
+echo "" >> $hosts
+echo "# Flussonic Crack" >> $hosts
+echo 127.0.0.1 license4.erlyvideo.org license4-1.erlyvideo.org license4-2.erlyvideo.org license4.flussonic.com debian.erlyvideo.org apt.flussonic.com pulse.erlyvideo.org erlyvideo.ru erlyvideo.org >> /etc/hosts
+service flussonic restart
+
+IP=$(curl -s ifconfig.me)
+
+# Display connection information
+echo -e "${GREEN}"
+echo "Done - Login Details"
+echo -e "${NC}"
+echo "URL: http://$IP:80"
+echo "Username: admin"
+echo "Password: admin123"
