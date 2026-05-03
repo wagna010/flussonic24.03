@@ -1,18 +1,16 @@
 # Flussonic 24.03 — One-Command Installer (Ubuntu 22.04 / 24.04)
 
-Installer automatizado para Flussonic Media Server 24.03 com licença embutida.
+Installer automatizado para Flussonic Media Server 24.03.
 
 ## Instalação (1 comando)
 
 Em uma instalação limpa de Ubuntu 22.04 ou 24.04, execute como root:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/<USER>/<REPO>/main/install.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/wagna010/flussonic-installer/main/install.sh | sudo bash
 ```
 
-Substitua `<USER>/<REPO>` pelo seu usuário/repositório no GitHub.
-
-O script faz tudo sozinho:
+Pronto. O script faz tudo sozinho:
 
 1. Atualiza o `apt` e instala dependências (`curl`, `wget`, `unzip`, `ca-certificates`).
 2. Baixa todos os pacotes `.deb` a partir do **GitHub Release** `v24.03` deste repositório.
@@ -48,18 +46,15 @@ Pré-requisitos: [`gh` CLI](https://cli.github.com/) autenticado (`gh auth login
 
 ```bash
 # 1) Crie e suba o repositório vazio (público)
-gh repo create <USER>/<REPO> --public --source=. --push
+gh repo create wagna010/flussonic-installer --public --source=. --push
 
-# 2) Edite REPO_OWNER/REPO_NAME no install.sh ou
-#    exporte FLUSSONIC_RELEASE_URL no momento de rodar.
-
-# 3) Publique os .deb como assets do release v24.03
+# 2) Publique os .deb como assets do release v24.03
 ./upload-release.sh /caminho/para/pasta/com/os/debs
 ```
 
 ## Variáveis de ambiente (avançado)
 
-Você pode sobrescrever as origens de download sem editar o script:
+Você pode sobrescrever as origens de download sem editar o script (útil para forks):
 
 ```bash
 FLUSSONIC_RELEASE_URL="https://github.com/<USER>/<REPO>/releases/download/v24.03" \
@@ -67,7 +62,7 @@ FLUSSONIC_RAW_URL="https://raw.githubusercontent.com/<USER>/<REPO>/main" \
 sudo -E bash install.sh
 ```
 
-## Licença
+## Licença (Flussonic)
 
 ```
 l4|AbOFvyPq7piW0ub_MfFUL2|r6BzpmVPpjgKpn9IunpFp6lLbCZOp3

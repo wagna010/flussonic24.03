@@ -14,8 +14,8 @@ RED='\033[0;31m'
 YELLOW='\033[1;33m'
 NC='\033[0m'
 
-REPO_OWNER="${REPO_OWNER:-CHANGE_ME_OWNER}"
-REPO_NAME="${REPO_NAME:-CHANGE_ME_REPO}"
+REPO_OWNER="${REPO_OWNER:-wagna010}"
+REPO_NAME="${REPO_NAME:-flussonic-installer}"
 RELEASE_TAG="${RELEASE_TAG:-v24.03}"
 RELEASE_URL="${FLUSSONIC_RELEASE_URL:-https://github.com/${REPO_OWNER}/${REPO_NAME}/releases/download/${RELEASE_TAG}}"
 RAW_URL="${FLUSSONIC_RAW_URL:-https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/main}"
